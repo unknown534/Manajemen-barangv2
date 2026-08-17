@@ -1,0 +1,1 @@
+<?php require 'quick_add.php'; ?>
